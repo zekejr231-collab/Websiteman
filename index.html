@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ZEKEJR CRASHER</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d001a;
+    --card: #150024;
+    --accent: #00ff9d;
+    --danger: #ff0066;
+    --text: #e0e0e0;
+  }
+  body {margin:0;height:100vh;background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle at center,#1a0033,#0d001a);}
+  .panel {background:var(--card);width:92%;max-width:440px;border-radius:20px;padding:34px 28px;box-shadow:0 0 60px rgba(0,255,157,0.3);border:2px solid #00ff9d33;position:relative;overflow:hidden;}
+  .panel::before {content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#00ff9d,#ff0066,#00aaff);animation:glow 3s infinite alternate;}
+  @keyframes glow {0%{opacity:0.7}100%{opacity:1}}
+  .logo {width:90px;height:90px;margin:0 auto 10px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:42px;color:#000;font-weight:bold;box-shadow:0 0 30px #00ff9d;}
+  h1 {text-align:center;margin:0 0 30px;font-family:'Orbitron',sans-serif;font-size:30px;background:linear-gradient(90deg,#00ff9d,#ff0066); -webkit-background-clip:text; -webkit-text-fill-color:transparent;}
+  label {display:block;margin:20px 0 8px;font-size:15px;color:#aaa;text-transform:uppercase;letter-spacing:1px;}
+  input, select {width:100%;padding:16px;border-radius:14px;border:1px solid #333;background:#1e0033;color:white;font-size:16px;box-sizing:border-box;transition:0.3s;}
+  input:focus, select:focus {outline:none;border-color:var(--accent);box-shadow:0 0 15px rgba(0,255,157,0.4);}
+  .btn {width:100%;padding:18px;margin:25px 0 12px;border:none;border-radius:16px;font-weight:bold;font-size:18px;cursor:pointer;transition:0.4s;letter-spacing:1px;}
+  .btn-boeng {background:linear-gradient(45deg,#ff0066,#ff3399);color:white;box-shadow:0 0 30px rgba(255,0,102,0.5);}
+  .btn-boeng:hover {transform:scale(1.03);box-shadow:0 0 40px rgba(255,0,102,0.8);}
+  .btn-stop {background:#000;color:var(--danger);border:2px solid var(--danger);}
+  .status {margin-top:20px;padding:16px;border-radius:12px;background:rgba(0,255,157,0.15);color:var(--accent);text-align:center;font-family:monospace;font-size:15px;display:none;animation:pulse 2s infinite;}
+  @keyframes pulse {0%,100%{opacity:0.8}50%{opacity:1}}
+  .footer {text-align:center;margin-top:30px;font-size:13px;color:#666;}
+  .warning {color:#ff3366;font-weight:bold;margin-top:15px;}
+</style>
+</head>
+<body>
+
+<div class="panel">
+  <div class="logo">B8</div>
+  <h1>*ZEKEJR CRASH V1*</h1>
+
+  <label>Target Number</label>
+  <input type="text" id="target" placeholder="+2341234567890" autocomplete="off">
+
+  <label>Weapon</label>
+  <select id="command">
+    <option value="boeng">ZEKEJR CRASH– ULTIMATE iOS CRASH 2025</option>
+    <option value="ransHardUi">RansHardUi – Radiation UIX Spam</option>
+    <option value="iosFreezeV2">iOS Freeze V2 – Payment Bomb</option>
+    <option value="androidCrash">Android Crash – 100k Mentions</option>
+    <option value="virusAlert">Virus Alert Loop</option>
+    <option value="catalogSpam">Catalog Infinite Spam</option>
+    <option value="fakeLiveLocation">Fake Live Location Tracker</option>
+    <option value="buttonFlood">Button + Call Flood</option>
+    <option value="groupInviteSpam">Group Invite Spam</option>
+    <option value="newsletterCrash">Newsletter + Poll Crash</option>
+    <option value="ultimateCrash">ULTIMATE COMBO (All at once)</option>
+  </select>
+
+  <button class="btn btn-boeng" onclick="execute()">LAUNCH ATTACK</button>
+  <button class="btn btn-stop" onclick="if(confirm('STOP ALL ATTACKS GLOBALLY?'))alert('Global stop signal sent')">EMERGENCY STOP</button>
+
+  <div id="status" class="status">ZEKEJR CRASH launched successfully!</div>
+
+  <div class="footer">
+    Extreme Private Tool • 2025<br>
+    <span class="warning">DO NOT ABUSE – CAN BRICK DEVICES</span>
+  </div>
+</div>
+
+<script>
+async function execute() {
+  const target = document.getElementById('target').value.trim();
+  const command = document.getElementById('command').value;
+  const status = document.getElementById('status');
+
+  if (!target || !target.startsWith('+')) return alert('Enter valid number with country code!');
+
+  const btn = document.querySelector('.btn-boeng');
+  btn.disabled = true;
+  btn.textContent = 'LAUNCHING ZEKEJR CRASH...';
+  status.style.display = 'none';
+
+  // Simulate attack (replace with your real backend later)
+  setTimeout(() => {
+    status.textContent = `\( {command.toUpperCase()} → \){target} LAUNCHED!`;
+    status.style.display = 'block';
+    btn.textContent = 'LAUNCH ATTACK';
+    btn.disabled = false;
+  }, 2800);
+}
+</script>
+
+</body>
+</html>
